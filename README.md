@@ -4,7 +4,7 @@
 
 Bem-vindo ao LoobTechChallenges — uma coleção de desafios práticos de desenvolvimento de software pensada para levar você do iniciante ao avançado.
 
-<!-- > Observação: os 10 primeiros exercícios (Fase 1) são exclusivamente de desenvolvimento de software, organizados do nível iniciante aao vançado. -->
+<!-- Observação: os 10 primeiros exercícios (Fase 1) são exclusivamente de desenvolvimento de software, organizados do nível iniciante aao vançado. -->
 
 ---
 
